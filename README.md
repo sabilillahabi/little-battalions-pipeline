@@ -6,7 +6,7 @@ Private development repository for cinematic English-language historical storyte
 
 ## Status
 
-Creative direction agreed; visual benchmarks, asset library, motion tests and implementation are pending. This is a documentation-only bootstrap, not an executable or production-ready pipeline.
+Seven creative concept stages approved in principle by Sabil. Visual & Production Bible V1 and workflow are documented. Master assets, controlled motion/environment tests, narrator audition and implementation remain pending. Documentation only; not production-ready.
 
 ## Creative foundation
 
@@ -39,11 +39,17 @@ On production request, ask only for missing inputs: topic or auto-recommendation
 
 Each output requires technical and creative QC, historical fact-check, visual-first thumbnail/cover (no oversized sensational text), and publish.md with platform-specific title, description, caption, hashtags, YouTube tags, related-video placement, sources, disclosures, audio rights, schedule/timezone and output paths. Record market QC after publication. No publishing with unresolved blocking QC.
 
+## Documentation
+
+- [VISUAL_PRODUCTION_BIBLE.md](VISUAL_PRODUCTION_BIBLE.md): authoritative text baseline covering seven approved concept stages, including corrected vehicle materials and audio/QC rules.
+- [PRODUCTION_WORKFLOW.md](PRODUCTION_WORKFLOW.md): intake, historical review, production, Three-Layer QC, deliverables and minimal implementation plan.
+- [templates/publish.md](templates/publish.md): metadata and release checklist for the master and four Shorts.
+
 ## Next milestones
 
-1. Develop original visual benchmarks and Soldier, Faction, Environment, Equipment and Cinematic Bible.
+1. Prepare original master asset references from approved concept boards; validate episode-specific historical details.
 2. Compare toy motion and environment treatments with controlled reference shots.
 3. Assess verified reusable modules from horror-pipeline after its V3 release audit. Record source commit and adapt only what is needed; do not fork unfinished code or merge repositories.
 4. Build a minimal end-to-end pilot (one documentary and derivative Shorts); measure actual capacity, free-resource limits and quality before scaling.
 
-No implementation, asset generation assignment or changes to existing horror repositories are authorized by this bootstrap.
+Concept images are not yet imported to this repo. No implementation, asset generation assignment or changes to existing horror repositories are authorized by this documentation.
