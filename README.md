@@ -41,6 +41,10 @@ Each output requires technical and creative QC, historical fact-check, visual-fi
 
 ## Documentation
 
+- [SKILL.md](SKILL.md): agent operating guide (activation required).
+- [RULES.md](RULES.md): mandatory production and release rules.
+- [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md): proposed pilot-first development and acceptance gates.
+- [templates/intake.md](templates/intake.md): founder input validation and brief approval.
 - [VISUAL_PRODUCTION_BIBLE.md](VISUAL_PRODUCTION_BIBLE.md): authoritative text baseline covering seven approved concept stages, including corrected vehicle materials and audio/QC rules.
 - [PRODUCTION_WORKFLOW.md](PRODUCTION_WORKFLOW.md): intake, historical review, production, Three-Layer QC, deliverables and minimal implementation plan.
 - [templates/publish.md](templates/publish.md): metadata and release checklist for the master and four Shorts.
